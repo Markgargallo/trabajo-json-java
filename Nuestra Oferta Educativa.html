@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>IES EL CAMINAS - Inicio</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="estilos.css">
+        <link rel="icon" href="baixa.png" type="image/x-icon">
+        <meta property="og:title" content="IES El Caminàs - Identidad Digital">
+        <meta property="og:description" content="Sitio web oficial del Instituto El Caminàs en Castellón.">
+    
+    </head>
+<body>
+    <header>
+        <h1>IES EL CAMINÀS</h1>
+        <nav>
+            <ul>
+                <li><a href="IES EL CAMINAS.html">Inicio</a></li>
+                <li><a href="Nuestra Oferta Educativa.html">Oferta educativa</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Horario 1º Curso Desarrollo de Aplicaciones Web (1CFSL)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Hora</th>
+                        <th>Lunes</th>
+                        <th>Martes</th>
+                        <th>Miércoles</th>
+                        <th>Jueves</th>
+                        <th>Viernes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>14:05 - 15:00</td>
+                        <td></td>
+                        <td>Tutoría Primero</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>15:00 - 15:55</td>
+                        <td rowspan="2">Sistemas informático</td>
+                        <td rowspan="3">Bases de Datos</td>
+                        <td>Inglés profesional</td>
+                        <td>Proyecto intermodula</td>
+                        <td rowspan="2">Bases de Datos</td>
+                    </tr>
+                    <tr>
+                        <td>15:55 - 16:50</td>
+                        <td>Itinerario personal</td>
+                        <td>Sistemas informático</td>
+                    </tr>
+                    <tr>
+                        <td>16:50 - 17:45</td>
+                        <td>Lenguajes de marcas</td>
+                        <td>Sistemas informático</td>
+                        <td>Lenguajes de marcas</td>
+                        <td>Programación</td>
+                    </tr>
+                    <tr>
+                        <td>17:45 - 18:10</td>
+                        <td colspan="5" style="text-align:center; font-weight:bold;">RECREO</td>
+                    </tr>
+                    <tr>
+                        <td>18:10 - 19:05</td>
+                        <td>Lenguajes de marcas</td>
+                        <td rowspan="3">Programación</td>
+                        <td>Sistemas informático</td>
+                        <td rowspan="2">Entornos de desarrollo</td>
+                        <td rowspan="2">Programación</td>
+                    </tr>
+                    <tr>
+                        <td>19:05 - 20:00</td>
+                        <td>Itinerario personal</td>
+                        <td rowspan="2">Programación</td>
+                    </tr>
+                    <tr>
+                        <td>20:00 - 20:55</td>
+                        <td>Entornos de desarrollo</td>
+                        <td>Itinerario personal</td>
+                        <td>Inglés profesional</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Departamentos y Ciclos</h2>
+            <article>
+                <details>
+                    <summary>Departamento de Informática y Comunicaciones</summary>
+                    <p>Este departamento gestiona los ciclos de Grado Medio (SMR) y Grado Superior (DAW y ASIR).</p>
+                    <ul>
+                        <li><strong>Jefe de Depto:</strong> Profesorado del centro</li>
+                        <li><strong>Ubicación:</strong> Pabellón B</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Departamento de Comercio y Marketing</summary>
+                    <p>Información sobre los ciclos de actividades comerciales y gestión de ventas.</p>
+                </details>
+            </article>
+        </section>
+
+        <section class="canvas-container">
+            <h2>Nuestra Identidad</h2>
+            <canvas id="canvasLogo" width="300" height="150"></canvas>
+            <p>Representación abstracta de los colores corporativos del instituto.</p>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 IES EL CAMINÀS. Castellón de la Plana.</p>
+    </footer>
+
+    <script>
+        const canvas = document.getElementById('canvasLogo');
+        const ctx = canvas.getContext('2d');
+    
+        ctx.fillStyle = "#009ee3"; 
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.lineTo(300, 0);
+        ctx.lineTo(300, 50);
+        ctx.bezierCurveTo(200, 100, 100, 20, 0, 70);
+        ctx.closePath();
+        ctx.fill();
+    
+        ctx.fillStyle = "#7bc143"; 
+        ctx.beginPath();
+        ctx.moveTo(0, 150);
+        ctx.lineTo(300, 150);
+        ctx.lineTo(300, 100);
+        ctx.bezierCurveTo(200, 150, 100, 70, 0, 120); 
+        ctx.closePath();
+        ctx.fill();
+        ctx.fillStyle = "#333";
+        ctx.font = "bold 16px 'Segoe UI'";
+        ctx.textAlign = "center";
+        ctx.fillText("IES EL CAMINÀS", 150, 140);
+    </script>
+</body>
+</html>

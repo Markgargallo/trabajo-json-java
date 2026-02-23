@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>IES EL CAMINAS - Inicio</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="estilos.css">
+        <link rel="icon" href="baixa.png" type="image/x-icon">
+        <meta property="og:title" content="IES El Caminàs - Identidad Digital">
+        <meta property="og:description" content="Sitio web oficial del Instituto El Caminàs en Castellón.">
+    
+    </head>
+<body>
+    <header>
+        <h1>IES EL CAMINÀS</h1>
+        <nav>
+            <ul>
+                <li><a href="IES EL CAMINAS.html">Inicio</a></li>
+                <li><a href="Nuestra Oferta Educativa.html">Oferta educativa</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Formulario de Matriculación</h2>
+            <form action="procesar_ficticio.php" method="post">
+                <fieldset>
+                    <legend>Datos Personales</legend>
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="nacimiento">Fecha de Nacimiento:</label>
+                    <input type="date" id="nacimiento" name="nacimiento">
+                </fieldset>
+                <fieldset>
+                    <legend>Información Académica</legend>
+                    <label for="curso">Selecciona el curso de interés:</label>
+                    <select id="curso" name="curso">
+                        <option value="1cfsl">1º CFGS Desarrollo de Aplicaciones Web (1CFSL)</option>
+                        <option value="2cfsl">2º CFGS Desarrollo de Aplicaciones Web</option>
+                        <option value="eso">ESO / Bachillerato</option>
+                    </select>
+                    <label for="mensaje">Observaciones:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+                </fieldset>
+                <div class="privacidad-check">
+                    <input type="checkbox" id="privacidad" name="privacidad" required>
+                    <label for="privacidad">Acepto la política de privacidad del centro.</label>
+                </div>
+                <button type="submit">Enviar Solicitud</button>
+            </form>
+        </section>
+        <section class="canvas-container">
+            <h2>Identidad Digital</h2>
+            <canvas id="canvasLogo" width="300" height="150"></canvas>
+            <p>Dibujo programado basado en el logotipo oficial del IES El Caminàs.</p>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <p>&copy; 2026 IES EL CAMINÀS. Castellón de la Plana.</p>
+    </footer>
+    <script>
+        const canvas = document.getElementById('canvasLogo');
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = "#009ee3";
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.lineTo(300, 0);
+        ctx.lineTo(300, 50);
+        ctx.bezierCurveTo(200, 100, 100, 20, 0, 70);
+        ctx.closePath();
+        ctx.fill();
+        ctx.fillStyle = "#7bc143";
+        ctx.beginPath();
+        ctx.moveTo(0, 150);
+        ctx.lineTo(300, 150);
+        ctx.lineTo(300, 100);
+        ctx.bezierCurveTo(200, 150, 100, 70, 0, 120);
+        ctx.closePath();
+        ctx.fill();
+        ctx.fillStyle = "#333";
+        ctx.font = "bold 16px 'Segoe UI'";
+        ctx.textAlign = "center";
+        ctx.fillText("IES EL CAMINÀS", 150, 140);
+    </script>
+</body>
+</html>
