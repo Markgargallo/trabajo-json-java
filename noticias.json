@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "titulo": "Pruebas homologadas de idiomas",
+    "fecha": "2026-01-15",
+    "contenido": "Convocatoria de las pruebas del nivel A2 del MCER para el curso 2025/2026.",
+    "categoria": "Idiomas",
+    "importante": true
+  },
+  {
+    "id": 2,
+    "titulo": "Horarios pruebas Libres",
+    "fecha": "2025-11-12",
+    "contenido": "Ya están disponibles los horarios oficiales de las pruebas libres para este curso.",
+    "categoria": "Exámenes",
+    "importante": false
+  },
+  {
+    "id": 3,
+    "titulo": "Nueva Jornada de Puertas Abiertas",
+    "fecha": "2026-04-15",
+    "contenido": "Ven a conocer nuestras instalaciones el próximo miércoles.",
+    "categoria": "Eventos",
+    "importante": true
+  }
+]
